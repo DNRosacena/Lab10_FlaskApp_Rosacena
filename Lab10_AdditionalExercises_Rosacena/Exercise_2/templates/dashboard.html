@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>My Dashboard</h2>
+<div class="profile-card">
+    <img src="{{ url_for('static', filename='uploads/' + (current_user.image_filename or 'default.png')) }}"
+         alt="Profile Picture">
+    <p><strong>Display Name:</strong> {{ current_user.display_name or 'Not set' }}</p>
+    <p><strong>Email:</strong> {{ current_user.email }}</p>
+    <a href="{{ url_for('edit_profile') }}">
+        <button>Edit Profile</button>
+    </a>
+</div>
+{% endblock %}
