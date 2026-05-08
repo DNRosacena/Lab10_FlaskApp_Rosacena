@@ -5,8 +5,8 @@ from flask_login import LoginManager, login_user, login_required, logout_user, c
 from werkzeug.security import generate_password_hash, check_password_hash
 
 # Step 2: Import forms and models
-from Lab10_FlaskApp_Rosacena.forms import RegisterForm, LoginForm
-from Lab10_FlaskApp_Rosacena.models import db, User, Student
+from forms import RegisterForm, LoginForm
+from models import db, User, Student
 import os
 
 # Step 3: Initialize Flask app with instance-relative config
